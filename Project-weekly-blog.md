@@ -8,3 +8,6 @@ Our group worked on putting together details for our presentation, including our
 
 ## Week 4 (3/21)
 This week I worked on creating and finishing up the Contribution Guidelines for our project. I followed a premade template, created by user briandk, and tried to cover most bases as I could within the span of our project.
+
+## Week 5 (3/28)
+I started working on my assigned section of the checklist. I took some time to look up methods that other users did, and started off with the code basis on a new branch within the repository.
