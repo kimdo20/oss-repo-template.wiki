@@ -12,5 +12,6 @@ This week I worked on creating and finishing up the Contribution Guidelines for 
 ## Week 5 (3/28)
 I started working on my assigned section of the checklist. I took some time to look up methods that other users did, and started off with the code basis on a new branch within the repository.
 
-Lab 9 Checkpoint 0: 
+<u>Lab 9 Checkpoint 0:</u>
+
 The topic I chose to review was the Faker.js and Color.js sabotage. While I do understand to a point that there may have been numerous factors that could have pushed the creator, Marak Squires, into a corner regarding his work and livelihood, I still do not agree with his directed attack. While he has stated that he no longer wishes to do open source, that still does not give any reasoning for purposefully attacking and sabotaging users who have been using his open source code. Open source was created for the purpose to help others, while also receiving help from others. I find that open source as a whole really is for the community, and to help one another, but there are always certain cases where someone turns their back on their initial ideals. The situation gets even more out of hand when said person also holds a majority of power on a certain subject, being its original creator and/or main contributor. There's nothing much the world could do to stop it; evidently shown when Marak's GitHub account was suspended but then given back to him as he holds numerous projects.
