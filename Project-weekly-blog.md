@@ -20,3 +20,7 @@ The topic I chose to review was the Faker.js and Color.js sabotage. While I do u
 This week I wasn't able to work too much on code, but I took the time to research other implementations of the checklist to see which would be a better fit for how we want ours to look.
 
 ## Week 7 (4/11)
+We reviewed over our initial base screen for the site, and came together to look it over and give some ideas of edits we could make before we merged the branch to main.
+
+## Week 8 (4/18)
+After reviewing the base screen, I went through into the branch and made any file and code clean-ups that were needed before the merge.
