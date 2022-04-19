@@ -23,4 +23,4 @@ This week I wasn't able to work too much on code, but I took the time to researc
 We reviewed over our initial base screen for the site, and came together to look it over and give some ideas of edits we could make before we merged the branch to main.
 
 ## Week 8 (4/18)
-After reviewing the base screen, I went through into the branch and made any file and code clean-ups that were needed before the merge. Once the branch was merged, I pulled the code onto my branch to continue working on the application from the new base.
+After reviewing the base screen, I went through into the branch and made any file and code clean-ups that were needed before the merge. Once the branch was merged, I pulled the code onto my branch to continue working on the application from the new base. I implemented a basic checklist following a tutorial by [Contact Mentor](https://contactmentor.com/checkbox-list-react-js-example/).
