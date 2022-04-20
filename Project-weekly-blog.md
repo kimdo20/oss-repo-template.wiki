@@ -24,3 +24,6 @@ We reviewed over our initial base screen for the site, and came together to look
 
 ## Week 8 (4/18)
 After reviewing the base screen, I went through into the branch and made any file and code clean-ups that were needed before the merge. Once the branch was merged, I pulled the code onto my branch to continue working on the application from the new base. I implemented a basic checklist following a tutorial by [Contact Mentor](https://contactmentor.com/checkbox-list-react-js-example/).
+
+## Week 9 (4/25)
+After further review, I decided to implement a different version of the checklist, following a tutorial by [ForHermer](https://reactjsexample.com/todo-list-app-built-with-javascript-and-react/).
